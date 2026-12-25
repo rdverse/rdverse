@@ -136,25 +136,6 @@ Beyond this, I had an electronics and communications engineering background and 
   </tr>
 </table>
 
-
-<!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%20hr%2020%20mins-blue?style=flat)
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-No Activity Tracked This Week
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-
-<!--END_SECTION:waka-->
 ---
 
 ## ⚡ I love experimenting, whether it's with ideas, life, fitness, or learning.
