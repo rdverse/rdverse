@@ -1,9 +1,13 @@
 name: Waka Readme
 
 on:
-  schedule:
-    # Runs at 12am UTC
-    - cron: '0 0 * * *'
+  # Scheduled runs are disabled: WakaTime returns 403 for WAKATIME_API_KEY
+  # ("API Keys are only for plugins, use your personal oauth token").
+  # Re-enable the daily cron after storing a WakaTime OAuth token as
+  # WAKATIME_API_KEY, and restore the START_SECTION:waka block in README.md.
+  # schedule:
+  #   # Runs at 12am UTC
+  #   - cron: '0 0 * * *'
   workflow_dispatch:
 
 jobs:
