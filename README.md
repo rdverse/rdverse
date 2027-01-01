@@ -136,6 +136,3 @@ Beyond this, I had an electronics and communications engineering background and 
   </tr>
 </table>
 
----
-
-## ⚡ I love experimenting, whether it's with ideas, life, fitness, or learning.
